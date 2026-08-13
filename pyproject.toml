@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gis-production-packaging-qa"
+version = "0.1.0"
+description = "ArcGIS Pro and Python toolkit for assignment geodatabase packaging, spreadsheet UID cross-validation, and production QA."
+requires-python = ">=3.9"
+authors = [{name = "Shah Imran Ahsan Chowdhury"}]
+readme = "README.md"
+dependencies = ["pandas>=1.5", "openpyxl>=3.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
